@@ -1112,8 +1112,8 @@ Scheme
 	CustomFontFiles
 	{
 		"1"		"resource/HALFLIFE2.ttf"
-		"2"		"resource/ZM.TTF" // ZMR
-		"3"		"resource/MONOFONT.TTF" // ZMR
+		"2"		"resource/zmv2.ttf" // ZMR
+		"3"		"resource/monofonto.ttf" // ZMR
 		"4"		"resource/built titling bd.ttf" // ZMR
 	}
 
